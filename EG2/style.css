@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  height: 100vh;
+  margin: 0;
+}
+
+.controls {
+  width: 300px;
+  padding: 20px;
+  background: #f4f4f4;
+  border-right: 2px solid #ddd;
+}
+
+.controls label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.controls input {
+  width: 100%;
+}
+
+.preview {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fafafa;
+}
+
+.box {
+  background: lightblue;
+  border: 5px solid black;
+  padding: 20px;
+  margin: 20px;
+  width: 150px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}

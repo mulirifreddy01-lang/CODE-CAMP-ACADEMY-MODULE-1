@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #d3bbbb;
+    width: 1000px;
+    height: 1000px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.header{
+    background-color: rgb(2, 2, 27);
+    color: azure;
+    text-align: center;
+    width: 1000px;
+    margin: auto;
+}
+
+.column {
+    flex-direction: column;
+    background-color: rgb(230, 202, 131);
+    align-items: center;
+    gap: 20px;
+    border-color: black;
+}
+
+.title{
+    height: 35px;
+    width: 1000px;
+    background-color: rgb(44, 1, 38);
+    color: white;
+    border-radius: 5px;
+
+}
+.main-container {
+    width: 63rem;
+    height: 15rem;
+    background-color: #f8f7f7;
+    border-radius: 5px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+    flex-direction:row;
+    display: flex;
+    row-gap: gap;
+    gap: 5px;
+    justify-content:space-around;
+    align-items: center;  
+}
+
+.IA-used{
+    background-color: aquamarine;
+    text-align:start;
+    border-radius: 5px;
+    gap:5px;
+    height: 220px;
+    width: 200px;
+}
+
+.IA-technologies {
+    background-color: rgb(236, 161, 103);
+    text-align:start;
+    border-radius: 5px;
+    gap:5px;
+    height: 220px;
+    width: 300px;
+}
+
+.IA-lean {
+    background-color: rgb(241, 170, 123);
+    text-align:start;
+    border-radius: 5px;
+    gap:10px;
+    height: 220px;
+    width: 250px;
+    color:rgb(3, 0, 0);
+}
+
+.IA-started {
+    background-color: aquamarine;
+    text-align:start;
+    border-radius: 5px;
+    gap:10px;
+    height: 220px;
+    width: 210px;
+    color:rgb(14, 0, 0);
+}
+
+.footer{
+    background-color: rgb(4, 4, 82);
+    width: 1000px;
+    height: 300px;
+    color:azure;
+    align-content: center;
+    text-align: center;
+}

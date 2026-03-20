@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Model Interactif</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="controls">
+    <h2>🎛️ Contrôles</h2>
+
+    <label>Padding: <span id="paddingVal">20</span>px</label>
+    <input type="range" min="0" max="100" value="20" id="padding">
+
+    <label>Margin: <span id="marginVal">20</span>px</label>
+    <input type="range" min="0" max="100" value="20" id="margin">
+
+    <label>Border: <span id="borderVal">5</span>px</label>
+    <input type="range" min="0" max="50" value="5" id="border">
+
+    <label>Width: <span id="widthVal">150</span>px</label>
+    <input type="range" min="50" max="300" value="150" id="width">
+
+    <label>Height: <span id="heightVal">100</span>px</label>
+    <input type="range" min="50" max="300" value="100" id="height">
+  </div>
+
+  <div class="preview">
+    <div class="box" id="box">Contenu</div>
+  </div>
+
+</body>
+</html>

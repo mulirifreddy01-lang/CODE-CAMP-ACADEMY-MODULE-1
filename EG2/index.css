@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+.controls {
+  display:flex;
+  width: 700px;
+  height: 500px;
+  padding: 50px;
+  background: #080808;
+  border-right: 2px solid #ddd;
+  border: 0px solid rgb(193, 231, 243);
+  border-radius: 5px;
+  margin:50px;
+  align-items: center;
+}
+
+.box {
+ 
+    width: 500px;
+    height: 100px;
+    padding: 100px;
+    border:50px solid rgb(250, 251, 252);
+    margin: 40px;
+    background-color: #974683;
+    color:rgb(7, 7, 7);
+    text-align:start;
+     
+}

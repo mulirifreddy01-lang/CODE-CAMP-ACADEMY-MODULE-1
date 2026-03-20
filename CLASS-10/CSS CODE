@@ -1,0 +1,111 @@
+* {
+    /* ready */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #eef1f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    width: 900px;
+    height: 500px;
+    margin: auto;
+/* complete */
+}
+.container {
+    width: 900px;
+    gap: 15px;
+    height: 400px;
+    display: flex;
+    flex-direction: start;
+    flex-wrap: wrap;
+    /* complete */
+}
+.header {
+    background-color: #1abc9c;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    height: 70px;
+    width: 900px;
+    /* complete */
+}
+.main {
+    background-color: #f0eeee;
+    height: 350px;
+    display: flex;
+    flex-direction: space-evenly;
+    justify-content: start;
+    align-items: start;
+    flex-wrap: wrap;
+    /* complete */
+}
+.top-section {
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+    /* complete */
+}
+.sidebar {
+    background-color: #34495e;
+    padding: 20px;
+    border-radius: 8px;
+    color: #ffffff;
+    /* complete */
+}
+.menu {
+    /* ready */
+    list-style: none;
+}
+.menu li {
+    /* ready */
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+.content {
+    /* ready */
+    flex: 1;
+    display: flex;
+    gap: 15px;
+}
+
+.content-box {
+    padding: 20px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    background-color: #ffffff;
+    justify-content: space-evenly;
+    /* complete */
+}
+
+.bottom-section {
+    /* complete */
+    gap: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    border-radius: 5px;
+}
+
+.bottom-box {
+    padding: 20px;
+    gap: 10px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    background-color: white;
+    border-radius: 8px;
+
+    /* complete */
+}
+
+.footer {
+    padding: 15px;
+    background-color: #ccc;
+    width: 900px;
+    display: flexbox;
+    flex-direction: space-evenly;
+    justify-content: center;
+    border-radius: 8px;
+    /* complete */
+}

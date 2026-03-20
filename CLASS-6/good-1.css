@@ -1,0 +1,29 @@
+.doc-body{
+    background-color: aqua;
+    font-family: sans-serif;
+}
+.main-container{
+    width: 500px;
+    height: 500px;
+    background-color: white
+}
+
+.title{
+    font-size: 30px;
+    color:aqua;
+    text-align: center
+}
+
+.role{
+    font-size: 16px;
+    font-weight: bold
+}
+
+.name{
+    font-size: 14px;
+    font-style: italic;
+}
+.location{
+    color:blue;
+    text-decoration: underline;
+}

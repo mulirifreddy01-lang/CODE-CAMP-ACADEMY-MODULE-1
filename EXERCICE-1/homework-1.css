@@ -1,0 +1,29 @@
+  .doc-body{
+    background-color: gray;
+  }
+  .header{
+    background-color: black;
+    font-family: sans-serif;
+}
+.title{
+        background-color: black;
+        color: white;
+        text-align: center;
+        font-size: 35px;
+}
+.subtitle{
+        color: white;
+        text-align: center;
+}
+.main{
+    background-color: gray;
+    font-family: sans-serif;
+}
+.section{
+    background-color: white;
+}
+.footer{
+background-color: black;
+color:white;
+text-align:center
+}
